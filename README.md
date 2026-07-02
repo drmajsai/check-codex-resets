@@ -22,6 +22,8 @@ The endpoint is undocumented and may change.
 
 ## Usage
 
+### Download and run
+
 Download and inspect:
 
 ```bash
@@ -46,6 +48,23 @@ Use a custom Codex auth path:
 
 ```bash
 CODEX_AUTH_PATH=/path/to/auth.json ./check-codex-resets.sh UTC
+```
+
+### Run from GitHub
+
+This is convenient, but inspect the script first if you do not already trust the
+current repository contents.
+
+Run with UTC:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/drmajsai/check-codex-resets/main/check-codex-resets.sh)
+```
+
+Run with a specific IANA timezone:
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/drmajsai/check-codex-resets/main/check-codex-resets.sh) America/New_York
 ```
 
 ## Requirements
