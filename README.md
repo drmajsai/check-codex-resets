@@ -1,6 +1,6 @@
 # check-codex-resets
 
-Check when your Codex reset credits expire.
+Check when your Codex reset credits expire with a single command line, can simply run it from git too.
 
 This is a small Bash wrapper around Python standard-library code. It reads your
 local Codex auth file, calls the ChatGPT backend reset-credit endpoint, and
